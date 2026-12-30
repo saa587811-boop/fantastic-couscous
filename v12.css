@@ -1,0 +1,47 @@
+/* SB13 — thème rouge et noir */
+:root{color-scheme:dark;--gg-bg:#070707;--gg-card:#120707;--gg-red:#ff1a1a;--gg-red-dark:#b30000;--gg-silver:#e6e6e6;--gg-muted:#b9a5a5}
+body{background:radial-gradient(circle at top,#2a0000 0%,#070707 60%)!important;color:var(--gg-silver)!important}
+.brand span{background:linear-gradient(90deg,#fff,#9a9a9a)!important;background-clip:text!important;color:transparent!important}
+.brand img{filter:drop-shadow(0 0 9px #ff1a1a)!important}
+.gg-v12-mark{border:1px solid var(--gg-red-dark)!important;background:linear-gradient(135deg,var(--gg-red),var(--gg-red-dark))!important;color:#fff!important;box-shadow:0 0 16px #ff1a1a66!important}
+.gg-v12-hero{border:1px solid var(--gg-red-dark)!important;background:radial-gradient(circle at 88% 0%,#ff1a1a30,transparent 42%),linear-gradient(135deg,#210707,#101010 72%)!important;box-shadow:0 0 24px #ff1a1a22!important}
+.gg-v12-hero h1{background:linear-gradient(#fff,#9a9a9a);background-clip:text;color:transparent}
+.gg-v12-kicker{color:#ff7777!important}
+.gg-v12-hero:after{border-color:#ff555555!important;box-shadow:0 0 0 18px #ff30300a,0 0 0 38px #ff303008!important}
+.card,.trust-panel,.v3-box,.gg-v4-item{background:linear-gradient(145deg,#1b1010f5,#101010f5)!important;border:1px solid #571717!important;box-shadow:0 0 24px #ff1a1a22!important}
+.trust-panel{background:linear-gradient(135deg,#1b0b0b,#101010)!important}
+input,textarea,select,.gg-v4-controls select{background:#0b0b0b!important;border:1px solid #b30000!important;color:#e6e6e6!important}
+input:focus,textarea:focus,select:focus{outline:none;border-color:#ff1a1a!important;box-shadow:0 0 10px #ff1a1a!important}
+button{background:linear-gradient(135deg,#ff1a1a,#b30000)!important;box-shadow:0 0 16px #ff1a1a66!important;color:#fff!important}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #ff6666!important;outline-offset:3px}
+.ghost-button{background:#171111!important;border:1px solid #6b2929!important;box-shadow:none!important}
+.profile-card{background:linear-gradient(135deg,#260909,#111 65%,#1d0808)!important;border-color:#8f2020!important}
+.profile-avatar,.avatar{background:linear-gradient(135deg,#ff3030,#920000)!important;border-color:#ff7777!important}
+.member-badge{background:#351010!important;border-color:#8f2020!important}
+.story-tile{background:#151010!important;border-color:#571717!important}
+.gg-v4-nav a{background:#ffffff0b!important;border-color:#571717!important;color:#eee!important}
+.gg-v4-nav a:hover,.gg-v4-nav a[aria-current=location]{background:#ff303022!important;border-color:#ff3030!important}
+.gg-v4-tag{color:#ffaaaa!important;border-color:#8f2020!important}
+.privacy-row{border-color:#571717!important}.switch{accent-color:#ff3030!important}
+footer{color:#aaa!important}footer .owner{color:#ff7777!important}
+body.gg-light{color-scheme:light;--bg:#f4f4f4!important;--line:#d6aaaa!important;--text:#211!important;--muted:#665!important;background:#f4f4f4!important;color:#211!important}
+body.gg-light .card,body.gg-light .v3-box,body.gg-light .trust-panel,body.gg-light .gg-v4-item,body.gg-light .gg-v4-nav a{background:#fff!important;border-color:#d6aaaa!important}
+body.gg-light input,body.gg-light textarea,body.gg-light select{background:#fff!important;color:#211!important;border-color:#d6aaaa!important}
+@media(max-width:480px){.gg-v12-hero{padding:18px 16px;border-radius:18px}.brand{gap:7px}.brand img{width:34px;height:34px}}
+@media(prefers-reduced-motion:reduce){button,.gg-v4-nav a{transition:none}}
+
+/* Suppression définitive de l'ancienne palette violette */
+:root{--violet:#b30000!important;--pink:#ff1a1a!important;--line:#4a1111!important;--muted:#b9a5a5!important}
+.brand span{background:linear-gradient(90deg,#fff,#e6e6e6)!important;background-clip:text!important;color:transparent!important}
+button{background:linear-gradient(135deg,#ff1a1a,#b30000)!important;color:#fff!important}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline-color:#ff5555!important}
+input:focus,textarea:focus,select:focus{border-color:#ff1a1a!important;box-shadow:0 0 10px #ff1a1a55!important}
+.profile-card{background:linear-gradient(135deg,#260909,#111 65%,#1d0808)!important;border-color:#8f2020!important}
+.profile-avatar,.avatar{background:linear-gradient(135deg,#ff3030,#920000)!important;border-color:#ff7777!important}
+.member-badge{background:#351010!important;border-color:#8f2020!important;color:#ffe5e5!important}
+.story-tile{background:#151010!important;border-color:#571717!important}
+.gg-v4-nav a[aria-current="location"]{border-color:#ff3030!important;background:#ff303022!important}
+.gg-v4-tag{color:#ffaaaa!important;border-color:#8f2020!important}
+.map-link{border-color:#571717!important}
+.qr-area{border:1px solid #8f2020!important}
+footer .owner{color:#ff7777!important}

@@ -1,0 +1,58 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+// Use the existing upload key when configured. Otherwise let Android Gradle
+// use its standard debug key so CI can still produce a test APK.
+def stableKeystorePath = System.getenv('ANDROID_KEYSTORE_PATH')
+def hasStableSigning = stableKeystorePath &&
+        file(stableKeystorePath).exists() &&
+        System.getenv('ANDROID_KEYSTORE_PASSWORD') &&
+        System.getenv('ANDROID_KEY_ALIAS') &&
+        System.getenv('ANDROID_KEY_PASSWORD')
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+}
+
+android {
+    namespace 'com.ghostbus.nyxai'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.ghostbus.nyxai'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    if (hasStableSigning) {
+        signingConfigs {
+            stable {
+                storeFile file(stableKeystorePath)
+                storePassword System.getenv('ANDROID_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('ANDROID_KEY_ALIAS')
+                keyPassword System.getenv('ANDROID_KEY_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            if (hasStableSigning) {
+                signingConfig signingConfigs.stable
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
